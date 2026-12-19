@@ -29,7 +29,7 @@
     clear();
     var mnav = document.getElementById('mobile-nav');
     var toggle = document.querySelector('.menu-toggle');
-    if (mnav && !mnav.hidden){ mnav.hidden = true; if (toggle) toggle.setAttribute('aria-expanded','false'); }
+    if (menuOpen()) setMenu(false);
     window.scrollTo(0, 0);
     if (reduce){ hide(); return; }
     start();
@@ -46,14 +46,29 @@
   // Mobile menu
   var toggle = document.querySelector('.menu-toggle');
   var mnav = document.getElementById('mobile-nav');
+  var backdrop = document.getElementById('nav-backdrop');
+  var header = document.querySelector('.site-header');
+  function setHeaderH(){ if (header) document.documentElement.style.setProperty('--hh', Math.round(header.getBoundingClientRect().height) + 'px'); }
+  function menuOpen(){ return !!(mnav && mnav.classList.contains('is-open')); }
+  function setMenu(open){
+    if (!toggle || !mnav) return;
+    setHeaderH();
+    mnav.hidden = !open;
+    mnav.classList.toggle('is-open', open);
+    if (backdrop) backdrop.classList.toggle('is-open', open);
+    document.body.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Zatvori meni' : 'Otvori meni');
+  }
+  setHeaderH();
+  window.addEventListener('resize', function(){ setHeaderH(); if (window.innerWidth > 1100 && menuOpen()) setMenu(false); });
+  window.addEventListener('load', setHeaderH);
   if (toggle && mnav){
-    toggle.addEventListener('click', function(){
-      var open = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!open));
-      mnav.hidden = open;
-      toggle.setAttribute('aria-label', open ? 'Otvori meni' : 'Zatvori meni');
-    });
-    mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mnav.hidden = true; toggle.setAttribute('aria-expanded','false'); }); });
+    setMenu(false);
+    toggle.addEventListener('click', function(e){ e.stopPropagation(); setMenu(!menuOpen()); });
+    mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+    if (backdrop) backdrop.addEventListener('click', function(){ setMenu(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menuOpen()){ setMenu(false); toggle.focus(); } });
   }
 
   // Tabs
