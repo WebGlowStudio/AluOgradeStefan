@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Srećna Nova 2027. godina | Alu Ograde Stefan</title>
+<meta name="description" content="Novogodišnja čestitka: Alu Ograde Stefan želi vam srećnu Novu 2027. godinu.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:title" content="Srećna Nova 2027. godina | Alu Ograde Stefan">
+<meta property="og:description" content="Novogodišnja čestitka: Alu Ograde Stefan želi vam srećnu Novu 2027. godinu.">
+<meta property="og:url" content="https://webglowstudio.github.io/AluOgradeStefan/cestitka.html">
+<meta property="og:image" content="https://webglowstudio.github.io/AluOgradeStefan/assets/og-aluograde.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0D0D0D;
+  --black-2:#141414;
+  --gold:#C8A253;
+  --gold-2:#E2C275;
+  --gold-3:#F1DCA6;
+  --ivory:#F3ECDD;
+  --serif:"Playfair Display","Times New Roman",serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:var(--black);overflow:hidden}
+body{font-family:var(--sans);font-weight:300;color:var(--ivory);position:fixed;inset:0;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+button,a{font:inherit}
+
+.stage{position:absolute;inset:0;overflow:hidden;background:
+  radial-gradient(ellipse at 50% 42%,#1c1a15 0%,#141414 45%,#0D0D0D 100%)}
+
+/* ---------- opened greeting ---------- */
+.greet{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));z-index:1}
+.card{position:relative;width:min(100%,560px);height:min(100%,860px);
+  background:linear-gradient(180deg,#151515 0%,#101010 100%);
+  border:1px solid rgba(200,162,83,.75);
+  box-shadow:0 30px 80px rgba(0,0,0,.7),inset 0 0 90px rgba(0,0,0,.55);
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:clamp(26px,5vh,56px) clamp(22px,6vw,60px) clamp(18px,3vh,34px);
+  opacity:0;transform:scale(.965);transition:opacity .9s ease .75s,transform 1.3s cubic-bezier(.2,.7,.2,1) .75s}
+.is-open .card{opacity:1;transform:none}
+.card::before{content:"";position:absolute;inset:7px;border:1px solid rgba(200,162,83,.28);pointer-events:none}
+.card::after{content:"";position:absolute;left:0;right:0;top:0;height:90px;pointer-events:none;
+  background:repeating-linear-gradient(180deg,rgba(226,194,117,.07) 0 5px,rgba(0,0,0,0) 5px 17px);
+  -webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent)}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-2);z-index:2}
+.c1{top:-1px;left:-1px;border-top-width:2px;border-left-width:2px}
+.c2{top:-1px;right:-1px;border-top-width:2px;border-right-width:2px}
+.c3{bottom:-1px;left:-1px;border-bottom-width:2px;border-left-width:2px}
+.c4{bottom:-1px;right:-1px;border-bottom-width:2px;border-right-width:2px}
+
+.card>*{flex-shrink:0}
+.emb{width:clamp(58px,9vh,84px);height:auto;color:var(--gold);position:relative;z-index:1}
+.brand{font-family:var(--serif);font-weight:600;letter-spacing:.26em;padding-left:.26em;
+  font-size:clamp(13px,2vh,17px);color:var(--ivory);margin-top:clamp(10px,1.8vh,18px)}
+.orn{width:min(100%,340px);height:auto;margin:clamp(12px,2.6vh,26px) 0}
+.year{font-family:var(--serif);font-weight:500;font-size:clamp(58px,11vh,104px);line-height:1;letter-spacing:.06em;padding-left:.06em;
+  background:linear-gradient(180deg,#F1DCA6 0%,#E2C275 40%,#C8A253 70%,#9d7c38 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.year-label{margin-top:clamp(6px,1.2vh,12px);font-size:clamp(10px,1.5vh,13px);letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:var(--gold-2)}
+h1{font-family:var(--serif);font-weight:500;color:var(--ivory);font-size:clamp(28px,4.6vh,44px);line-height:1.15;margin-top:clamp(14px,3vh,30px);letter-spacing:.005em}
+h1 em{font-style:italic;color:var(--gold-2)}
+.goldline{width:120px;height:1px;margin:clamp(12px,2.4vh,24px) auto;background:linear-gradient(90deg,rgba(200,162,83,0),var(--gold-2),rgba(200,162,83,0))}
+.msg{font-size:clamp(14px,2.1vh,17px);line-height:1.62;color:#D8D1C2;max-width:420px}
+.msg + .msg{margin-top:.55em}
+.sig{margin-top:clamp(10px,2.2vh,22px);font-family:var(--serif);font-style:italic;font-size:clamp(17px,2.5vh,22px);color:var(--gold-2)}
+.sig small{display:block;font-family:var(--sans);font-style:normal;font-weight:400;font-size:clamp(10px,1.4vh,12px);letter-spacing:.32em;padding-left:.32em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+
+.actions{margin-top:auto;padding-top:clamp(12px,2.4vh,24px);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;position:relative;z-index:3}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:10px 22px;cursor:pointer;text-decoration:none;
+  font-size:12px;font-weight:400;letter-spacing:.22em;padding-left:calc(22px + .22em);text-transform:uppercase;
+  border:1px solid rgba(200,162,83,.7);background:transparent;color:var(--gold-2);transition:background .3s ease,color .3s ease,border-color .3s ease}
+.btn:hover{background:rgba(200,162,83,.14);border-color:var(--gold-2)}
+.btn-solid{background:linear-gradient(180deg,#E2C275,#C8A253 60%,#A8863F);color:#0D0D0D;border-color:#E2C275;font-weight:500}
+.btn-solid:hover{background:linear-gradient(180deg,#F1DCA6,#E2C275 60%,#C8A253);color:#0D0D0D}
+.foot{margin-top:clamp(10px,1.8vh,16px);font-size:11px;letter-spacing:.2em;padding-left:.2em;color:rgba(226,194,117,.55);text-transform:uppercase}
+
+canvas#snow{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity 1.6s ease 1s}
+.is-open canvas#snow{opacity:1}
+
+/* ---------- cover: double gate ---------- */
+.cover{position:absolute;inset:0;z-index:10;overflow:hidden}
+.is-open .cover{pointer-events:none}
+.wing{position:absolute;top:0;bottom:0;width:50.1%;
+  background-color:#141414;
+  background-image:
+    linear-gradient(105deg,rgba(255,255,255,.045) 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,.03) 55%,rgba(255,255,255,0) 80%),
+    repeating-linear-gradient(180deg,#262626 0px,#1f1f1f 9px,#181818 24px,#121212 28px,#0D0D0D 32px,#0D0D0D 44px);
+  box-shadow:inset 0 0 140px rgba(0,0,0,.6);
+  transition:transform 1.5s cubic-bezier(.76,0,.24,1);
+  will-change:transform}
+.wing::before,.wing::after{content:"";position:absolute;left:0;right:0;height:22px;background:linear-gradient(180deg,#2a2a2a,#131313);border-top:1px solid rgba(200,162,83,.38);border-bottom:1px solid rgba(0,0,0,.7)}
+.wing::before{top:0}
+.wing::after{bottom:0;background:linear-gradient(0deg,#2a2a2a,#131313)}
+.wing-l{left:0;border-right:2px solid #2c2c2c}
+.wing-r{right:0;border-left:2px solid #2c2c2c}
+.post{position:absolute;top:0;bottom:0;width:12px;background:linear-gradient(90deg,#0a0a0a,#242424 45%,#0a0a0a);border-left:1px solid rgba(226,194,117,.5);border-right:1px solid rgba(226,194,117,.5)}
+.wing-l .post{right:0}
+.wing-r .post{left:0}
+.handle{position:absolute;top:50%;width:6px;height:72px;margin-top:14vh;background:linear-gradient(180deg,#9d7c38,#E2C275 40%,#C8A253 70%,#8a6b2e);box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.wing-l .handle{right:22px}
+.wing-r .handle{left:22px}
+.is-open .wing-l{transform:translateX(-101%)}
+.is-open .wing-r{transform:translateX(101%)}
+
+.seam{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;z-index:11;
+  background:linear-gradient(180deg,rgba(226,194,117,0),var(--gold-2) 30%,#FFF4D6 50%,var(--gold-2) 70%,rgba(226,194,117,0));
+  box-shadow:0 0 18px 4px rgba(226,194,117,.45);transition:opacity .3s ease}
+.is-open .seam{opacity:0}
+
+.plaque{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;
+  width:min(86vw,440px);text-align:center;
+  padding:clamp(28px,5vh,46px) clamp(18px,5vw,52px) clamp(26px,4.5vh,42px);
+  background:linear-gradient(180deg,rgba(20,20,20,.97),rgba(13,13,13,.97));
+  border:1px solid var(--gold);
+  box-shadow:0 0 0 6px rgba(13,13,13,.85),0 0 0 7px rgba(200,162,83,.25),0 24px 70px rgba(0,0,0,.7);
+  transition:opacity .45s ease,transform .6s ease}
+.plaque::before{content:"";position:absolute;inset:6px;border:1px solid rgba(200,162,83,.3);pointer-events:none}
+.is-open .plaque{opacity:0;transform:translate(-50%,-52%) scale(.96)}
+.plaque .emb{width:clamp(64px,10vh,88px)}
+.plaque .brand{font-size:clamp(15px,2.4vh,22px);margin-top:clamp(12px,2.2vh,20px)}
+.plaque .yr{font-family:var(--serif);font-weight:500;font-size:clamp(54px,10vh,92px);line-height:1;letter-spacing:.08em;padding-left:.08em;margin-top:clamp(14px,3vh,28px);
+  background:linear-gradient(180deg,#F1DCA6 0%,#E2C275 40%,#C8A253 70%,#9d7c38 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.plaque .yl{margin-top:10px;font-size:clamp(10px,1.5vh,12px);letter-spacing:.46em;padding-left:.46em;text-transform:uppercase;color:var(--gold-2)}
+.plaque .cap{margin-top:clamp(12px,2.4vh,22px);font-family:var(--serif);font-style:italic;font-size:clamp(15px,2.2vh,19px);color:#D8D1C2}
+.open-btn{margin-top:clamp(18px,3.4vh,32px);min-height:48px;padding:12px 30px;padding-left:calc(30px + .24em);letter-spacing:.24em;position:relative;overflow:hidden}
+.open-btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;transform:skewX(-20deg);
+  background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.38),rgba(255,255,255,0));animation:sheen 3.6s ease-in-out infinite}
+@keyframes sheen{0%,55%{left:-60%}80%,100%{left:130%}}
+.plaque .foot{margin-top:clamp(14px,2.4vh,22px)}
+
+@media (max-width:420px){
+  .actions{gap:8px;flex-wrap:nowrap}
+  .actions .btn{padding:9px 14px;padding-left:calc(14px + .18em);letter-spacing:.18em;font-size:11px;min-height:40px}
+}
+@media (max-height:620px){
+  .orn{display:none}
+  .card{padding-top:18px;padding-bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .wing,.card,.plaque,.seam,canvas#snow{transition-duration:.01s!important;transition-delay:0s!important}
+  .open-btn::after{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <!-- Otvorena čestitka -->
+  <main class="greet" id="greet" aria-hidden="true">
+    <article class="card">
+      <span class="corner c1" aria-hidden="true"></span><span class="corner c2" aria-hidden="true"></span>
+      <span class="corner c3" aria-hidden="true"></span><span class="corner c4" aria-hidden="true"></span>
+
+      <svg class="emb" viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="6" height="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="57" y="1" width="6" height="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <g fill="currentColor"><rect x="10" y="5" width="44" height="4"/><rect x="10" y="13" width="44" height="4"/><rect x="10" y="21" width="44" height="4"/><rect x="10" y="29" width="44" height="4"/><rect x="10" y="37" width="44" height="4"/></g>
+        <rect x="31.25" y="1" width="1.5" height="46" fill="#F1DCA6"/>
+      </svg>
+      <p class="brand">ALU OGRADE STEFAN</p>
+
+      <svg class="orn" viewBox="0 0 340 24" aria-hidden="true" focusable="false">
+        <line x1="10" y1="12" x2="140" y2="12" stroke="#C8A253" stroke-width=".8"/>
+        <line x1="200" y1="12" x2="330" y2="12" stroke="#C8A253" stroke-width=".8"/>
+        <rect x="164" y="6" width="12" height="12" transform="rotate(45 170 12)" fill="none" stroke="#C8A253" stroke-width="1"/>
+        <rect x="167.5" y="9.5" width="5" height="5" transform="rotate(45 170 12)" fill="#C8A253"/>
+        <path d="M150 5 L151.3 10.7 L157 12 L151.3 13.3 L150 19 L148.7 13.3 L143 12 L148.7 10.7 Z" fill="#C8A253"/>
+        <path d="M190 5 L191.3 10.7 L197 12 L191.3 13.3 L190 19 L188.7 13.3 L183 12 L188.7 10.7 Z" fill="#C8A253"/>
+        <rect x="7" y="9" width="6" height="6" transform="rotate(45 10 12)" fill="#C8A253"/>
+        <rect x="327" y="9" width="6" height="6" transform="rotate(45 330 12)" fill="#C8A253"/>
+      </svg>
+
+      <p class="year" aria-hidden="true">2027</p>
+      <p class="year-label">Nova godina</p>
+
+      <h1>Srećna Nova <em>2027.</em> godina</h1>
+      <div class="goldline" aria-hidden="true"></div>
+      <p class="msg">Poštovani klijenti i partneri, hvala vam na poverenju koje ste nam ukazali.</p>
+      <p class="msg">Želimo vam da nova godina donese zdravlje, mir i uspeh, kao i siguran i lep dom u kome ćete uživati sa svojim najbližima.</p>
+      <p class="sig">Srdačno, Alu Ograde Stefan</p>
+
+      <div class="actions">
+        <button class="btn" id="replay" type="button" tabindex="-1">Ponovi</button>
+        <a class="btn" id="back" href="index.html" tabindex="-1">Nazad na sajt</a>
+      </div>
+      <p class="foot">WebGlow Studio · predlog</p>
+    </article>
+  </main>
+
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- Zatvorena kapija / korica -->
+  <div class="cover" id="cover">
+    <div class="wing wing-l" aria-hidden="true"><span class="post"></span><span class="handle"></span></div>
+    <div class="wing wing-r" aria-hidden="true"><span class="post"></span><span class="handle"></span></div>
+    <div class="seam" aria-hidden="true"></div>
+    <div class="plaque">
+      <svg class="emb" viewBox="0 0 64 48" role="img" aria-label="Grb Alu Ograde Stefan">
+        <rect x="1" y="1" width="6" height="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="57" y="1" width="6" height="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <g fill="currentColor"><rect x="10" y="5" width="44" height="4"/><rect x="10" y="13" width="44" height="4"/><rect x="10" y="21" width="44" height="4"/><rect x="10" y="29" width="44" height="4"/><rect x="10" y="37" width="44" height="4"/></g>
+        <rect x="31.25" y="1" width="1.5" height="46" fill="#F1DCA6"/>
+      </svg>
+      <p class="brand">ALU OGRADE STEFAN</p>
+      <p class="yr">2027</p>
+      <p class="yl">Novogodišnja čestitka</p>
+      <p class="cap">Imamo nešto za vas</p>
+      <button class="btn btn-solid open-btn" id="open" type="button">Otvori čestitku</button>
+      <p class="foot">WebGlow Studio · predlog</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage'),greet=document.getElementById('greet'),
+      openBtn=document.getElementById('open'),replay=document.getElementById('replay'),back=document.getElementById('back');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function setTab(opened){
+    greet.setAttribute('aria-hidden',opened?'false':'true');
+    replay.tabIndex=opened?0:-1;back.tabIndex=opened?0:-1;
+    openBtn.tabIndex=opened?-1:0;
+  }
+  function open(){
+    if(stage.classList.contains('is-open'))return;
+    stage.classList.add('is-open');setTab(true);startSnow();
+    setTimeout(function(){try{replay.focus({preventScroll:true})}catch(e){}},reduce?20:1700);
+  }
+  function close(){
+    stage.classList.remove('is-open');setTab(false);stopSnow();
+    setTimeout(function(){try{openBtn.focus({preventScroll:true})}catch(e){}},reduce?20:1500);
+  }
+  openBtn.addEventListener('click',open);
+  replay.addEventListener('click',close);
+
+  /* ---- calm golden snow / starlight ---- */
+  var cv=document.getElementById('snow'),ctx=cv.getContext('2d'),parts=[],raf=null,W=0,H=0,dpr=1;
+  function resize(){
+    dpr=Math.min(window.devicePixelRatio||1,2);W=window.innerWidth;H=window.innerHeight;
+    cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cv.style.width=W+'px';cv.style.height=H+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  window.addEventListener('resize',resize);resize();
+  function mk(init){
+    var star=Math.random()<.18;
+    return {x:Math.random()*W,y:init?Math.random()*H:-10,r:star?1.6+Math.random()*1.6:.6+Math.random()*1.5,
+      vy:.12+Math.random()*.32,ph:Math.random()*Math.PI*2,sw:.15+Math.random()*.35,a:.25+Math.random()*.55,
+      tw:.008+Math.random()*.02,star:star};
+  }
+  function count(){return Math.round(Math.min(70,Math.max(28,W*H/16000)))}
+  function drawStar(p,al){
+    ctx.save();ctx.translate(p.x,p.y);ctx.globalAlpha=al;ctx.fillStyle='#E2C275';
+    ctx.beginPath();var r=p.r*2.2,k=r*.22;
+    ctx.moveTo(0,-r);ctx.quadraticCurveTo(k,-k,r,0);ctx.quadraticCurveTo(k,k,0,r);ctx.quadraticCurveTo(-k,k,-r,0);ctx.quadraticCurveTo(-k,-k,0,-r);
+    ctx.fill();ctx.restore();
+  }
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i];p.ph+=p.tw;p.y+=p.vy;p.x+=Math.sin(p.ph*.6)*p.sw;
+      if(p.y>H+12){parts[i]=mk(false);continue}
+      var al=p.a*(.6+.4*Math.sin(p.ph*2));
+      if(p.star){drawStar(p,al)}else{
+        ctx.globalAlpha=al;ctx.fillStyle=i%3?'#E2C275':'#F1DCA6';
+        ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();
+      }
+    }
+    ctx.globalAlpha=1;
+    raf=requestAnimationFrame(frame);
+  }
+  function startSnow(){
+    parts=[];var n=count();for(var i=0;i<n;i++)parts.push(mk(true));
+    if(reduce){ctx.clearRect(0,0,W,H);for(var j=0;j<parts.length;j++){var p=parts[j];ctx.globalAlpha=p.a*.6;ctx.fillStyle='#E2C275';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;return}
+    if(!raf)raf=requestAnimationFrame(frame);
+  }
+  function stopSnow(){if(raf){cancelAnimationFrame(raf);raf=null}setTimeout(function(){if(!raf)ctx.clearRect(0,0,W,H)},1700)}
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){if(raf){cancelAnimationFrame(raf);raf=null}}
+    else if(stage.classList.contains('is-open')&&!raf&&!reduce){raf=requestAnimationFrame(frame)}
+  });
+})();
+</script>
+</body>
+</html>
